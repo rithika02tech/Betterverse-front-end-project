@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Betterverse - Explore Your Alternate Self</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: black;
+            color: white;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background: url('https://media4.giphy.com/media/D35fOVm9gSQ91icJeR/giphy.webp?cid=790b7611da766nzfy6q87fb87lrwwwsh81a9zeqabmu76qz9&ep=v1_gifs_search&rid=giphy.webp&ct=g') no-repeat center center/cover;
+            animation: moveBackground 20s linear infinite;
+        }
+        @keyframes moveBackground {
+            0% { background-position: 0 0; }
+            100% { background-position: 100% 100%; }
+        }
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: rgba(0, 0, 0, 0.6);
+        }
+        .glow-text {
+            font-size: 3em;
+            font-weight: bold;
+            text-transform: uppercase;
+            color: cyan;
+            text-shadow: 0 0 10px cyan, 0 0 20px cyan, 0 0 40px cyan;
+        }
+        .subtext {
+            font-size: 1.2em;
+            color: lightgray;
+        }
+        .btn {
+            margin-top: 20px;
+            padding: 10px 20px;
+            font-size: 1.2em;
+            color: black;
+            background: cyan;
+            border: none;
+            cursor: pointer;
+            text-decoration: none;
+            border-radius: 5px;
+            box-shadow: 0 0 10px cyan;
+        }
+        .btn:hover {
+            background: white;
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <h1 class="glow-text">Welcome to Betterverse</h1>
+        <p class="subtext">Step into the multiverse and discover your alternate selves.</p>
+        <a href="file:///C:/Users/Rithika/OneDrive/Desktop/front%20end/betterverse%20input%20page%20.html" class="btn">Explore Now</a>
+    </div>
+</body>
+</html>
